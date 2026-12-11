@@ -1,0 +1,24 @@
+==========================================================================
+                     OFFICIAL ACADEMIC REPORT CARD                        
+==========================================================================
+ Generated On : 11-Dec-2026 10:56:25         Academic Year: 2026-27
+--------------------------------------------------------------------------
+ Student Name : vaishali chargundi               Roll No : 123
+ Department   : Computer Technology              Class Rank: #1 of 1
+==========================================================================
+ Code | Subject Name                                 | Max      | Obtained
+--------------------------------------------------------------------------
+ SUB1 | Object-Oriented Analysis & Design (OOAD)     | 100      |  96.00
+ SUB2 | Java Programming                             | 100      |  94.00
+ SUB3 | Operating Systems (OS)                       | 100      |  90.00
+ SUB4 | Data Structures & Algorithms (DSA)           | 100      |  95.00
+ SUB5 | AI & Machine Learning (AIML)                 | 100      |  90.00
+==========================================================================
+ Total Marks   : 465.00 / 500.00
+ Percentage    : 93.00%
+ CGPA (10-pt)  : 9.79
+ Final Grade   : O (Outstanding)
+ Result Status : PASS
+==========================================================================
+ Note: Minimum 40.00 marks required in each subject to qualify.
+==========================================================================
